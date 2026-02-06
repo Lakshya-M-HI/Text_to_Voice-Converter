@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text to Voice - Convertor</title>
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <link rel="stylesheet" href="output.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="bg-[#0f172a] flex items-center justify-center min-h-screen">
+
+    <div class="w-full max-w-md bg-[#020617] rounded-2xl p-6 shadow-xl">
+
+        <h1 class="text-2xl font-semibold text-white text-center mb-2">
+            Text to Voice
+        </h1>
+
+        <p class="text-gray-400 text-center mb-6">
+            Convert your text into natural voice
+        </p>
+
+        <textarea placeholder="Type or paste your text here..." class="input-text w-full h-32 resize-none rounded-xl bg-[#020617] border border-gray-700 
+                   p-4 text-white placeholder-gray-500 focus:outline-none
+                   focus:ring-2 focus:ring-indigo-500 mb-4">
+        </textarea>
+
+        <div class="grid grid-cols-2 gap-3 mb-4">
+            <select
+                class="voice-selector bg-[#020617] border border-gray-700 rounded-xl p-3 text-white focus:outline-none">
+            </select>
+
+
+            <select name="volume"
+                class="vol-selector bg-[#020617] border border-gray-700 rounded-xl p-3 text-white focus:outline-none">
+                <option value="0.7">Medium</option>
+                <option value="0.4">Slow</option>
+                <option value="1">Hign</option>
+            </select>
+        </div>
+
+        <button type="button" class="convert-btn w-full bg-indigo-600 hover:bg-indigo-700 transition
+                   text-white py-3 rounded-xl font-medium">
+            Convert to Voice
+        </button>
+        <button type="button" class="stop-btn w-full bg-red-500 hover:bg-red-400 transition
+                   text-white py-3 rounded-xl font-medium mt-3">
+            Stop
+        </button>
+
+    </div>
+
+</body>
+
+</html>
